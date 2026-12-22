@@ -1,3 +1,1 @@
-def call() {
-    echo "Building application from shared library"
-}
+echo "Building application from shared library"
